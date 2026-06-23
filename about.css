@@ -1,0 +1,138 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #162037;
+    color: #fff;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.container{
+    display:grid;
+    grid-template-columns:1fr auto;
+    align-items:center;
+    width:100%;
+    padding:20px;
+}
+.logo{
+    font-size: 25px;
+    margin-left:20px;
+    margin-top: 20px;
+}
+.navbar{
+    display:flex;
+    gap:20px;
+}
+.navbar a{
+    font-size: 20px;
+    margin-left: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight:700;
+    transition: all 0.3s ease-in-out;
+    margin-top: 20px;
+    margin-right:20px;
+}
+.navbar a:hover{
+    color: #00abf0;
+}
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:50px;
+    align-items:center;
+    padding:100px;
+    animation:slideUp 1s ease-in-out;
+}
+
+.home-img img{
+    width:100%;
+    max-width:300px;
+    height:auto;
+    object-fit:cover;
+    border:5px solid #00abf0;
+    border-radius:10px;
+}
+
+.about-text{
+    max-width:1000px;
+    margin-left: 0px;
+}
+
+.about-text h2{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.about-text p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+main{
+    flex: 0.5;
+}
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media(max-width:768px){
+    .logo{
+        margin:0;
+        text-align:center;
+    }
+
+    .container{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:15px;
+    }
+
+    .navbar{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .home{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+        text-align:center;
+        padding:20px;     /* changed from 100px */
+        gap:25px;
+    }
+
+
+    .about-text{
+        margin-left:0;
+    }
+
+    .home-img img{
+        width:250px;
+        height:250px;
+        margin:auto;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}
+footer{
+    display:grid;
+    place-items:center;
+    padding:20px;
+}

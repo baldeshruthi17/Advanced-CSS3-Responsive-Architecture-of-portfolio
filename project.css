@@ -1,0 +1,152 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #162037;
+    color: #fff;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr auto;
+    align-items:center;
+    width:100%;
+    padding:20px;
+}
+.logo{
+    font-size: 25px;
+    margin-left:20px;
+    margin-top: 20px;
+}
+.navbar{
+    display:flex;
+    gap:20px;
+}
+.navbar a{
+    font-size: 20px;
+    margin-left: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-weight:700;
+    transition: all 0.3s ease-in-out;
+    margin-top: 20px;
+    margin-right:20px;
+}
+.navbar a:hover{
+    color: #00abf0;
+}
+.projects-section{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    text-align:center;
+    animation: slideUp 1s ease-in-out;
+}
+
+.projects-section h2{
+    font-size:2.5rem;
+    color:#e5e6e9;
+    margin-bottom:15px;
+}
+
+.projects-section p{
+    font-size: 12px;
+    line-height:1.6;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.card{
+    background: #162037;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    text-align:left;
+    border:2px solid #00abf0;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:10px;
+}
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+main{
+    flex: 0.5;
+}
+@media(max-width:768px){
+
+    .logo{
+        margin:0;
+        text-align:center;
+    }
+    .container{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:15px;
+    }
+
+    .navbar{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .home{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .about-text{
+        margin-left:0;
+    }
+
+    .home-img img{
+        width:250px;
+        height:250px;
+        margin:auto;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}
+footer{
+    display:grid;
+    place-items:center;
+    padding:20px;
+}
